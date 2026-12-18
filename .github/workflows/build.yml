@@ -46,6 +46,6 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: AutoMatchX-APK(2)
+          name: AutoMatchX-APK
           path: ${{ steps.find.outputs.dir }}/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
